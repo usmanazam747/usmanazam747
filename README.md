@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Usman 👋
 
-AI / full-stack engineer in Bremen, Germany, finishing my MSc (Embedded Systems and Software Engineering, University of Bremen).
+AI / full-stack engineer in Bremen, Germany, finishing my MSc (Control, Microsystems and Microelectronics, University of Bremen).
 
 **Open to full-time roles from January 2027** in Bremen, Hamburg, Berlin, Munich, Frankfurt, NRW or remote.
 
