@@ -6,7 +6,35 @@ AI / full-stack engineer in Bremen, Germany, finishing my MSc (Control, Microsys
 
 I build products end to end: a TypeScript/React front end, a Python/FastAPI back end, an AI layer that has to behave (agents, tool use over MCP, RAG), and the CI and tests that keep it honest.
 
-## Featured projects
+## Focus: software for real estate and property management
+
+Since February 2026 I have been a full-stack working student at **SNIPE Solutions**, a software company that builds AI products, platforms and automations for its clients. Client code is private, so here is what I worked on and where you can see the same skills in my public projects.
+
+**For a real estate company:** rent increases from the first draft to the new rent, letters sent by post, payment reminders, bank connection, spreadsheet import with AI matching.
+
+**For a property manager:** rental contracts, terminations, contacts, vacancy reports, and tenant and property data synced from their existing software.
+
+**For other companies:** a quotation tool for a manufacturer, a CRM with AI features and a learning platform for car dealers. I also worked on SNIPE's internal project management tool.
+
+| What I can do | Tools I used at work | See it in public |
+|---|---|---|
+| Build a feature end to end, from database to screen | React, Next.js, TypeScript, FastAPI, PostgreSQL | [Hausverwaltung portal](https://github.com/usmanazam747/hausverwaltung-portal) |
+| Turn business and legal rules into tested code | Python, SQL, pytest, Vitest | [Nebenkostenabrechnung](https://github.com/usmanazam747/nebenkostenabrechnung) |
+| Build AI assistants that ask before they act | MCP, LangGraph, Agno, Azure OpenAI | [agent-guardrails-langgraph](https://github.com/usmanazam747/agent-guardrails-langgraph) |
+| Control who can see and change what | Supabase row-level security, OAuth | [Atlas](https://github.com/usmanazam747/atlas) |
+| Connect outside services | finAPI, DocuSign, Microsoft Graph, WhatsApp, LetterXpress | |
+| Find and fix errors in running systems | GitHub Actions, Playwright | [Atlas](https://github.com/usmanazam747/atlas) |
+
+### My own demos
+
+All companies and data in these are invented.
+
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **Hausverwaltung portal** | Website, flat listings, tenant portal and damage report board for a property manager, in German and English. Handles emergencies, deadlines and who pays in an owners' association. | Next.js, TypeScript, Tailwind | [live](https://usmanazam747.github.io/hausverwaltung-portal/) · [repo](https://github.com/usmanazam747/hausverwaltung-portal) |
+| **Nebenkostenabrechnung** | Settles a building's yearly running costs to the cent: tenant changes, vacancy, heating, CO₂ costs and legal deadlines. | Next.js, TypeScript | [live](https://usmanazam747.github.io/nebenkostenabrechnung/) · [repo](https://github.com/usmanazam747/nebenkostenabrechnung) |
+
+## Other projects
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
